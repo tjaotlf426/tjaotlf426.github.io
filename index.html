@@ -1,0 +1,32 @@
+---
+layout: default
+description: "부산과 거제의 카페·맛집, 직접 써 본 물건 후기를 하나씩 기록하는 개인 후기 사이트"
+---
+<section class="hero">
+  <p class="hero-eyebrow">{{ site.tagline }}</p>
+  <h1>{{ site.title }}</h1>
+  <p class="hero-desc">{{ site.description }}</p>
+</section>
+
+{% if site.posts.size > 0 %}
+<div class="post-grid">
+  {% for post in site.posts %}
+  <article class="post-card">
+    <a href="{{ post.url | relative_url }}">
+      {% if post.image %}
+      <div class="card-thumb"><img src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy"></div>
+      {% endif %}
+      <div class="card-text">
+        <p class="card-meta">{% for c in post.categories %}<span>{{ c }}</span> {% endfor %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time></p>
+        <h2>{{ post.title }}</h2>
+        <p class="card-ex">{{ post.excerpt | strip_html | strip_newlines | truncate: 95 }}</p>
+      </div>
+    </a>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<section class="empty">
+  <p>아직 올라온 글이 없어요. 첫 글을 기다리고 있어요!</p>
+</section>
+{% endif %}

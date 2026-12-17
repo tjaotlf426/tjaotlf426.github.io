@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /write/
+
+User-agent: Yeti
+Allow: /
+Disallow: /write/
+
+Sitemap: https://tjaotlf426.github.io/sitemap.xml

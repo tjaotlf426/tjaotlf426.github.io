@@ -1,0 +1,42 @@
+title: "부산 후기노트"
+tagline: "부산·거제에서 가 보고, 먹어 보고, 써 본 것"
+description: "부산과 거제의 카페·맛집, 직접 써 본 물건 후기를 하나씩 기록하는 개인 후기 사이트"
+url: "https://tjaotlf426.github.io"
+baseurl: ""
+lang: ko-KR
+timezone: Asia/Seoul
+
+author:
+  name: "김말이"
+
+permalink: /posts/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  posts_limit: 30
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - .gitignore
