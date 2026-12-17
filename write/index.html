@@ -403,14 +403,27 @@ title: "글쓰기"
       }
     }
 
-    // 사진 표시를 마크다운으로 바꾸기 ([사진1], [1], 줄 단독 숫자 1 모두 지원)
-    var mdBody = body;
+    // 사진 표시를 마크다운으로 바꾸기 ([사진1], [1], 줄 단독 숫자 1 또는 "10 11" 모두 지원)
+    var photoMap = {};
+    photos.forEach(function (p) { photoMap[String(p.label)] = p; });
+    var mdBody = body.split('\n').map(function (line) {
+      var trimmed = line.trim();
+      if (trimmed && /^[\d\s,]+$/.test(trimmed)) {
+        var nums = trimmed.split(/[\s,]+/).filter(Boolean);
+        if (nums.length > 0 && nums.every(function (n) { return !!photoMap[n]; })) {
+          return '\n' + nums.map(function (n) {
+            var p = photoMap[n];
+            return '![사진' + p.label + '](../../assets/images/' + slug + '/' + p.filename + ')';
+          }).join('\n\n') + '\n';
+        }
+      }
+      return line;
+    }).join('\n');
     photos.forEach(function (p) {
       var path = '../../assets/images/' + slug + '/' + p.filename;
       var md = '\n\n![사진' + p.label + '](' + path + ')\n\n';
       mdBody = mdBody.split('[사진' + p.label + ']').join(md);
       mdBody = mdBody.split('[' + p.label + ']').join(md);
-      mdBody = mdBody.replace(new RegExp('^[ \\t]*' + p.label + '[ \\t]*$', 'gm'), md);
     });
     // 본문에 안 넣은 사진은 맨 뒤에 붙이기
     photos.forEach(function (p) {
@@ -423,7 +436,7 @@ title: "글쓰기"
     var plain = body
       .replace(/\[사진\d+\]/g, ' ')
       .replace(/\[\d+\]/g, ' ')
-      .replace(/^[ \t]*\d+[ \t]*$/gm, ' ')
+      .replace(/^[ \t]*[\d\s,]+$/gm, ' ')
       .replace(/\s+/g, ' ')
       .trim();
     var description = plain.slice(0, 110).trim();
