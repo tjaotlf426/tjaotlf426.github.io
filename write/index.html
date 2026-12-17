@@ -62,7 +62,7 @@ title: "글쓰기"
       <input class="w-in" id="photos" type="file" accept="image/*" multiple>
       <div class="w-photos" id="photoList"></div>
 
-      <label class="w-l" for="body">본문 <span>사진 넣을 자리에서 [사진1]처럼 쓰거나 아래 '본문에 넣기'를 누르세요</span></label>
+      <label class="w-l" for="body">본문 <span>사진 넣을 줄에 1, 2, 3처럼 숫자만 쓰거나 아래 '본문에 넣기'를 누르세요</span></label>
       <textarea class="w-in" id="body" placeholder="글을 쓰세요..."></textarea>
 
       <div class="w-row">
@@ -206,7 +206,7 @@ title: "글쓰기"
       var el = document.createElement('div'); el.className = 'w-photo';
       var im = document.createElement('img'); im.src = p.url; im.alt = '사진' + p.label;
       var info = document.createElement('div');
-      info.appendChild(document.createTextNode('사진' + p.label));
+      info.appendChild(document.createTextNode(p.label + '번 사진'));
       var ins = document.createElement('button'); ins.type = 'button'; ins.textContent = '본문에 넣기';
       ins.onclick = function () { insertMarker(p.label); };
       var del = document.createElement('button'); del.type = 'button'; del.textContent = '삭제';
@@ -222,7 +222,7 @@ title: "글쓰기"
 
   function insertMarker(label) {
     var ta = $('#body');
-    var mark = '[사진' + label + ']';
+    var mark = String(label);
     var start = (ta.selectionStart == null) ? ta.value.length : ta.selectionStart;
     var end = (ta.selectionEnd == null) ? ta.value.length : ta.selectionEnd;
     var before = ta.value.slice(0, start);
@@ -374,12 +374,14 @@ title: "글쓰기"
 
     var tags = tagsRaw.split(',').map(function (s) { return s.trim().replace(/^#/, ''); }).filter(Boolean);
 
-    // 사진 표시를 마크다운으로 바꾸기
+    // 사진 표시를 마크다운으로 바꾸기 ([사진1], [1], 줄 단독 숫자 1 모두 지원)
     var mdBody = body;
     photos.forEach(function (p) {
-      var marker = '[사진' + p.label + ']';
       var path = '../../assets/images/' + slug + '/' + p.filename;
-      mdBody = mdBody.split(marker).join('\n\n![사진' + p.label + '](' + path + ')\n\n');
+      var md = '\n\n![사진' + p.label + '](' + path + ')\n\n';
+      mdBody = mdBody.split('[사진' + p.label + ']').join(md);
+      mdBody = mdBody.split('[' + p.label + ']').join(md);
+      mdBody = mdBody.replace(new RegExp('^[ \\t]*' + p.label + '[ \\t]*$', 'gm'), md);
     });
     // 본문에 안 넣은 사진은 맨 뒤에 붙이기
     photos.forEach(function (p) {
@@ -389,7 +391,12 @@ title: "글쓰기"
     });
     mdBody = mdBody.replace(/\n{4,}/g, '\n\n\n').trim();
 
-    var plain = body.replace(/\[사진\d+\]/g, ' ').replace(/\s+/g, ' ').trim();
+    var plain = body
+      .replace(/\[사진\d+\]/g, ' ')
+      .replace(/\[\d+\]/g, ' ')
+      .replace(/^[ \t]*\d+[ \t]*$/gm, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
     var description = plain.slice(0, 110).trim();
 
     var fm = ['---', 'layout: post', 'title: ' + JSON.stringify(title), 'date: ' + dateValue];
