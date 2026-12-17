@@ -286,7 +286,7 @@ title: "글쓰기"
       if (!p) throw new Error('글을 읽지 못했어요');
       var base = path.split('/').pop().replace(/\.md$/, '');
       var slug = base.replace(/^\d{4}-\d{2}-\d{2}-/, '');
-      editing = { base: base, slug: slug, dateValue: p.fm.date || '' };
+      editing = { base: base, slug: slug, dateValue: p.fm.date || '', image: p.fm.image || '' };
       $('#title').value = p.fm.title || '';
       $('#category').value = (p.fm.categories && p.fm.categories[0]) || '';
       $('#tags').value = (p.fm.tags || []).join(', ');
@@ -396,6 +396,7 @@ title: "글쓰기"
     if (category) fm.push('categories: ' + JSON.stringify([category]));
     if (tags.length) fm.push('tags: ' + JSON.stringify(tags));
     if (photos.length) fm.push('image: ' + JSON.stringify(SITE + '/assets/images/' + slug + '/' + photos[0].filename));
+    else if (editing && editing.image) fm.push('image: ' + JSON.stringify(editing.image));
     if (description) fm.push('description: ' + JSON.stringify(description));
     fm.push('---', '', '');
     var md = fm.join('\n') + mdBody + '\n';
