@@ -9,6 +9,12 @@ timezone: Asia/Seoul
 author:
   name: "김말이"
 
+categories_list:
+  - "가볼만한곳"
+  - "여행팁"
+  - "일상"
+  - "각종 정보"
+
 permalink: /posts/:title/
 
 markdown: kramdown

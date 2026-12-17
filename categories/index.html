@@ -7,12 +7,35 @@ permalink: /categories/
 <section class="page">
   <h1>카테고리</h1>
 
-  {% if site.categories.size > 0 %}
+  {% assign listed = site.categories_list %}
+
+  {% if listed and listed.size > 0 %}
   <nav class="cat-chips" aria-label="카테고리 바로가기">
-    {% for category in site.categories %}<a href="#{{ category[0] | uri_escape }}">{{ category[0] }} <b>{{ category[1].size }}</b></a>{% endfor %}
+    {% for name in listed %}{% assign cposts = site.categories[name] %}<a href="#{{ name | uri_escape }}">{{ name }} <b>{{ cposts.size | default: 0 }}</b></a>{% endfor %}
   </nav>
+  {% endif %}
+
+  {% for name in listed %}
+  {% assign cposts = site.categories[name] %}
+  <section class="cat-block" id="{{ name }}">
+    <h2>{{ name }}</h2>
+    {% if cposts and cposts.size > 0 %}
+    <ul>
+      {% for post in cposts %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="cat-empty">아직 글이 없어요.</p>
+    {% endif %}
+  </section>
+  {% endfor %}
 
   {% for category in site.categories %}
+  {% unless listed contains category[0] %}
   <section class="cat-block" id="{{ category[0] }}">
     <h2>{{ category[0] }}</h2>
     <ul>
@@ -24,9 +47,6 @@ permalink: /categories/
       {% endfor %}
     </ul>
   </section>
+  {% endunless %}
   {% endfor %}
-
-  {% else %}
-  <p>아직 카테고리에 담긴 글이 없어요.</p>
-  {% endif %}
 </section>

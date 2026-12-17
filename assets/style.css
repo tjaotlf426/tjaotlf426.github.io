@@ -168,6 +168,13 @@ img { max-width: 100%; height: auto; display: block; }
 .cat-block li a { text-decoration: none; font-weight: 700; }
 .cat-block li a:hover { color: var(--accent); }
 .cat-block time { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
+.cat-empty {
+  margin: 0;
+  padding: 12px 2px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
 
 /* ── 글 화면 ──────────────────────────────────────────── */
 .post { padding-top: 26px; }
