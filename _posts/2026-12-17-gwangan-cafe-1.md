@@ -135,7 +135,9 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 이런 개인실도 괜찮겠어요.
 
 
-10 11
+![사진10](../../assets/images/gwangan-cafe-1/10.jpg)
+
+![사진11](../../assets/images/gwangan-cafe-1/11.jpg)
 
 
 화장실은 회색 타일로 마감해
@@ -156,7 +158,11 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 
 안마의자
 
-12 13 14
+![사진12](../../assets/images/gwangan-cafe-1/12.jpg)
+
+![사진13](../../assets/images/gwangan-cafe-1/13.jpg)
+
+![사진14](../../assets/images/gwangan-cafe-1/14.jpg)
 
 갈색 안마의자 2대가
 서로 나란하게 놓여 있고
@@ -198,7 +204,9 @@ OTT
 안마의자 기능
 
 
-17 18
+![사진17](../../assets/images/gwangan-cafe-1/17.jpg)
+
+![사진18](../../assets/images/gwangan-cafe-1/18.jpg)
 
 
 등받이에는 목 주변을 감싸는
@@ -242,23 +250,3 @@ OTT
 바다를 감상하는 것 외에도
 차와 개인실에서의 여유로운 휴식을
 함께 즐길 공간을 발견해서 정말 좋아요!
-
-![사진10](../../assets/images/gwangan-cafe-1/10.jpg)
-
-
-![사진11](../../assets/images/gwangan-cafe-1/11.jpg)
-
-
-![사진12](../../assets/images/gwangan-cafe-1/12.jpg)
-
-
-![사진13](../../assets/images/gwangan-cafe-1/13.jpg)
-
-
-![사진14](../../assets/images/gwangan-cafe-1/14.jpg)
-
-
-![사진17](../../assets/images/gwangan-cafe-1/17.jpg)
-
-
-![사진18](../../assets/images/gwangan-cafe-1/18.jpg)
