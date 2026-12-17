@@ -65,6 +65,15 @@ title: "글쓰기"
       <label class="w-l" for="body">본문 <span>사진 넣을 줄에 1, 2, 3처럼 숫자만 쓰거나 아래 '본문에 넣기'를 누르세요</span></label>
       <textarea class="w-in" id="body" placeholder="글을 쓰세요..."></textarea>
 
+      <label class="w-l" for="placeUrl">네이버 플레이스 링크 <span>선택 · 넣으면 글 아래에 지도 카드가 생겨요</span></label>
+      <input class="w-in" id="placeUrl" type="url" placeholder="예: https://naver.me/... 또는 네이버 지도 주소">
+
+      <label class="w-l" for="placeName">장소 이름 <span>선택 · 비워 두면 글 제목으로 표시돼요</span></label>
+      <input class="w-in" id="placeName" type="text" placeholder="예: 광안리 ○○카페">
+
+      <label class="w-l" for="placeAddr">주소 <span>선택</span></label>
+      <input class="w-in" id="placeAddr" type="text" placeholder="예: 부산 수영구 광안해변로 ...">
+
       <div class="w-row">
         <button class="w-btn" id="publish" type="button">발행하기</button>
         <button class="w-btn secondary" id="resetBtn" type="button">처음부터</button>
@@ -293,6 +302,9 @@ title: "글쓰기"
       $('#slug').value = slug;
       $('#slug').disabled = true;
       $('#body').value = p.body;
+      $('#placeUrl').value = p.fm.place_url || '';
+      $('#placeName').value = p.fm.place_name || '';
+      $('#placeAddr').value = p.fm.place_addr || '';
       $('#editorTitle').textContent = '글 고치는 중';
       setMsg($('#editMsg'), '불러왔어요. 고치고 아래 발행하기를 누르면 돼요.', 'ok');
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -313,6 +325,9 @@ title: "글쓰기"
     $('#slug').value = '';
     $('#slug').disabled = false;
     $('#body').value = '';
+    $('#placeUrl').value = '';
+    $('#placeName').value = '';
+    $('#placeAddr').value = '';
     $('#editorTitle').textContent = '새 글 쓰기';
     renderPhotos();
     setMsg($('#pubMsg'), '');
@@ -374,6 +389,20 @@ title: "글쓰기"
 
     var tags = tagsRaw.split(',').map(function (s) { return s.trim().replace(/^#/, ''); }).filter(Boolean);
 
+    var placeUrl = $('#placeUrl').value.trim();
+    var placeName = $('#placeName').value.trim();
+    var placeAddr = $('#placeAddr').value.trim();
+
+    // 본문 한 줄에 네이버 지도/플레이스 링크만 있으면 자동으로 지도 카드로 전환
+    if (!placeUrl) {
+      var naverLineRe = /^[ \t]*(https?:\/\/(?:naver\.me|map\.naver\.com|m\.place\.naver\.com|place\.map\.kakao\.com)[^\s]*)[ \t]*$/m;
+      var nm = body.match(naverLineRe);
+      if (nm) {
+        placeUrl = nm[1];
+        body = body.replace(naverLineRe, '').replace(/\n{3,}/g, '\n\n').trim();
+      }
+    }
+
     // 사진 표시를 마크다운으로 바꾸기 ([사진1], [1], 줄 단독 숫자 1 모두 지원)
     var mdBody = body;
     photos.forEach(function (p) {
@@ -404,6 +433,9 @@ title: "글쓰기"
     if (tags.length) fm.push('tags: ' + JSON.stringify(tags));
     if (photos.length) fm.push('image: ' + JSON.stringify(SITE + '/assets/images/' + slug + '/' + photos[0].filename));
     else if (editing && editing.image) fm.push('image: ' + JSON.stringify(editing.image));
+    if (placeUrl) fm.push('place_url: ' + JSON.stringify(placeUrl));
+    if (placeName) fm.push('place_name: ' + JSON.stringify(placeName));
+    if (placeAddr) fm.push('place_addr: ' + JSON.stringify(placeAddr));
     if (description) fm.push('description: ' + JSON.stringify(description));
     fm.push('---', '', '');
     var md = fm.join('\n') + mdBody + '\n';
