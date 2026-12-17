@@ -131,6 +131,44 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--muted);
 }
 
+/* ── 카테고리 ─────────────────────────────────────────── */
+.cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 22px;
+}
+.cat-chips a {
+  text-decoration: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+.cat-chips a:hover { border-color: var(--accent); color: var(--accent); }
+.cat-chips a b { color: var(--accent); margin-left: 2px; }
+.cat-block { margin-top: 34px; }
+.cat-block h2 { font-size: 1.15rem; margin: 0 0 10px; letter-spacing: -0.02em; }
+.cat-block ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.cat-block li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 2px;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.96rem;
+}
+.cat-block li a { text-decoration: none; font-weight: 700; }
+.cat-block li a:hover { color: var(--accent); }
+.cat-block time { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
+
 /* ── 글 화면 ──────────────────────────────────────────── */
 .post { padding-top: 26px; }
 .post-cats { margin: 0 0 6px; }

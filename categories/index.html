@@ -1,0 +1,32 @@
+---
+layout: default
+title: 카테고리
+description: "부산 거제 여행 카테고리별 글 모음"
+permalink: /categories/
+---
+<section class="page">
+  <h1>카테고리</h1>
+
+  {% if site.categories.size > 0 %}
+  <nav class="cat-chips" aria-label="카테고리 바로가기">
+    {% for category in site.categories %}<a href="#{{ category[0] | uri_escape }}">{{ category[0] }} <b>{{ category[1].size }}</b></a>{% endfor %}
+  </nav>
+
+  {% for category in site.categories %}
+  <section class="cat-block" id="{{ category[0] }}">
+    <h2>{{ category[0] }}</h2>
+    <ul>
+      {% for post in category[1] %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+
+  {% else %}
+  <p>아직 카테고리에 담긴 글이 없어요.</p>
+  {% endif %}
+</section>

@@ -8,6 +8,12 @@ description: "부산과 거제의 여행지·카페·맛집을 다녀온 후기�
   <p class="hero-desc">{{ site.description }}</p>
 </section>
 
+{% if site.categories.size > 0 %}
+<nav class="cat-chips" aria-label="카테고리">
+  {% for category in site.categories %}<a href="{{ '/categories/' | relative_url }}#{{ category[0] | uri_escape }}">{{ category[0] }}</a>{% endfor %}
+</nav>
+{% endif %}
+
 {% if site.posts.size > 0 %}
 <div class="post-grid">
   {% for post in site.posts %}
