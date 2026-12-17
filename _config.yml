@@ -28,10 +28,6 @@ kramdown:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
-  - jekyll-feed
-
-feed:
-  posts_limit: 30
 
 defaults:
   - scope:
