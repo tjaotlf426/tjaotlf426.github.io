@@ -11,7 +11,7 @@ place_addr: "부산 수영구 광안해변로 237 8층"
 description: "광안리 족욕 공간이 궁금해서 우부드 인 광안에 방문했는데 TV까지 갖춘 개인실이 눈에 띄었어요~ 베이지색으로 꾸민 내부부터 일반 카페와는 다른 구성이 보여서 공간 곳곳을 소개해 보려구요. 우부드 인"
 ---
 
-![사진1](../../assets/images/gwangan-cafe-1/1.jpg)
+![벽걸이 TV와 원목 테이블, 라탄 바구니가 놓인 우부드 인 광안 개인실](/assets/images/gwangan-cafe-1/1.jpg)
 
 
 광안리 족욕 공간이 궁금해서
@@ -32,7 +32,10 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 주차: 전용 주차장 X / 인근 유료주차장 이용
 
 
-![사진2](../../assets/images/gwangan-cafe-1/2.jpg)
+## 입구와 코스별 안내
+
+
+![라탄 조명과 아이보리 벽면이 보이는 우부드 인 광안 입구](/assets/images/gwangan-cafe-1/2.jpg)
 
 
 문 너머로 보이는 라탄 조명과
@@ -45,7 +48,7 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 이용 안내를 살펴보기 좋았어요.
 
 
-![사진3](../../assets/images/gwangan-cafe-1/3.jpg)
+![오션뷰 족욕 40분 13,000원 등 코스별 이용 요금이 적힌 안내문](/assets/images/gwangan-cafe-1/3.jpg)
 
 
 벽에 코스별 안내문이 붙어 있어
@@ -57,10 +60,10 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 코스를 선택하기 좋겠어요.
 
 
-매장 내부
+## 매장 내부와 오션뷰 좌석
 
 
-![사진4](../../assets/images/gwangan-cafe-1/4.jpg)
+![둥근 카운터와 라탄 수납장, 전신거울이 보이는 매장 내부](/assets/images/gwangan-cafe-1/4.jpg)
 
 
 둥글게 마감한 카운터 옆으로
@@ -73,10 +76,7 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 아기자기한 인테리어였답니다.
 
 
-오션뷰 좌석
-
-
-![사진5](../../assets/images/gwangan-cafe-1/5.jpg)
+![통창 너머로 광안대교와 광안리 해변이 내려다보이는 오션뷰 좌석](/assets/images/gwangan-cafe-1/5.jpg)
 
 
 광안리 족욕 좌석은 창을 향해 있어
@@ -89,10 +89,10 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 높은 위치에서 보는 매력이 있었죠.
 
 
-셀프바
+## 셀프바
 
 
-![사진6](../../assets/images/gwangan-cafe-1/6.jpg)
+![정수기와 종이컵, 원형 거울이 있는 셀프바](/assets/images/gwangan-cafe-1/6.jpg)
 
 
 정수기 옆에는 종이컵을 준비해 두어
@@ -105,7 +105,7 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 인테리어에 신경 쓴 모습이었어요.
 
 
-![사진7](../../assets/images/gwangan-cafe-1/7.jpg)
+![온수 추출 후 티백을 넣으라는 셀프바 안내 문구](/assets/images/gwangan-cafe-1/7.jpg)
 
 
 차를 준비하는 순서도 안내해
@@ -114,7 +114,7 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 티백을 넣으라고 적어뒀답니다.
 
 
-![사진8](../../assets/images/gwangan-cafe-1/8.jpg)
+![페퍼민트·캐모마일·얼그레이 등 이름표가 붙은 티백 통](/assets/images/gwangan-cafe-1/8.jpg)
 
 
 투명한 통에 종류별로 나뉜 티백은
@@ -123,10 +123,10 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 재미까지 더해주는 구성이었어요.
 
 
-개별 휴식 공간
+## 개별 휴식 공간
 
 
-![사진9](../../assets/images/gwangan-cafe-1/9.jpg)
+![번호 1이 적힌 우부드 인 광안 개인실 문](/assets/images/gwangan-cafe-1/9.jpg)
 
 
 룸마다 번호가 적힌 문이 있어
@@ -135,9 +135,9 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 이런 개인실도 괜찮겠어요.
 
 
-![사진10](../../assets/images/gwangan-cafe-1/10.jpg)
+![회색 타일로 마감된 화장실 변기와 휴지걸이](/assets/images/gwangan-cafe-1/10.jpg)
 
-![사진11](../../assets/images/gwangan-cafe-1/11.jpg)
+![물결 무늬 유리 세면대와 손 세정제, 바디로션](/assets/images/gwangan-cafe-1/11.jpg)
 
 
 화장실은 회색 타일로 마감해
@@ -156,13 +156,13 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 표면 무늬까지 눈에 띄었답니다.
 
 
-안마의자
+## 안마의자와 편의 소품
 
-![사진12](../../assets/images/gwangan-cafe-1/12.jpg)
+![나란히 놓인 갈색 안마의자 2대와 접어 둔 담요](/assets/images/gwangan-cafe-1/12.jpg)
 
-![사진13](../../assets/images/gwangan-cafe-1/13.jpg)
+![원목 테이블 위 수건 바구니와 티슈, 리모컨](/assets/images/gwangan-cafe-1/13.jpg)
 
-![사진14](../../assets/images/gwangan-cafe-1/14.jpg)
+![롤 수건과 수면양말, 칫솔, 리모컨이 담긴 바구니](/assets/images/gwangan-cafe-1/14.jpg)
 
 갈색 안마의자 2대가
 서로 나란하게 놓여 있고
@@ -180,7 +180,7 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 모아두었답니다.
 
 
-![사진15](../../assets/images/gwangan-cafe-1/15.jpg)
+![개별 포장된 칫솔과 룸핏 스팀 아이마스크](/assets/images/gwangan-cafe-1/15.jpg)
 
 
 개별 포장된 칫솔과
@@ -192,7 +192,7 @@ TV까지 갖춘 개인실이 눈에 띄었어요~
 OTT
 
 
-![사진16](../../assets/images/gwangan-cafe-1/16.jpg)
+![넷플릭스 프로필 목록이 떠 있는 벽걸이 TV](/assets/images/gwangan-cafe-1/16.jpg)
 
 
 벽걸이 TV에는 Netflix가
@@ -204,9 +204,9 @@ OTT
 안마의자 기능
 
 
-![사진17](../../assets/images/gwangan-cafe-1/17.jpg)
+![목 패드가 달린 안마의자 등받이](/assets/images/gwangan-cafe-1/17.jpg)
 
-![사진18](../../assets/images/gwangan-cafe-1/18.jpg)
+![안마의자 팔걸이에 있는 조작 버튼과 USB 포트](/assets/images/gwangan-cafe-1/18.jpg)
 
 
 등받이에는 목 주변을 감싸는
@@ -222,7 +222,7 @@ OTT
 담요
 
 
-![사진19](../../assets/images/gwangan-cafe-1/19.jpg)
+![안마의자 앞 바구니 위에 접어 둔 아이보리 담요](/assets/images/gwangan-cafe-1/19.jpg)
 
 
 안마의자 앞에는 담요를 접어두어
@@ -238,7 +238,7 @@ OTT
 퇴실 안내
 
 
-![사진20](../../assets/images/gwangan-cafe-1/20.jpg)
+![퇴실 시 문을 닫지 말라는 안내문이 붙은 개인실 문](/assets/images/gwangan-cafe-1/20.jpg)
 
 
 문 안쪽에는 퇴실 안내문이 있어

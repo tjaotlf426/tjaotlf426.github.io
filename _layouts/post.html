@@ -11,7 +11,10 @@ layout: default
   </header>
 
   <div class="post-body">
-    {{ content }}
+    {%- comment -%} 본문 사진은 지연 로딩으로, 페이지 첫 사진은 LCP를 위해 즉시 로딩으로 {%- endcomment -%}
+    {%- assign post_body = content | replace: '<img ', '<img loading="lazy" decoding="async" ' -%}
+    {%- assign post_body = post_body | replace_first: '<img loading="lazy" decoding="async" ', '<img loading="eager" fetchpriority="high" decoding="async" ' -%}
+    {{ post_body }}
   </div>
 
   {% if page.place_url %}

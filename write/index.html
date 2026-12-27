@@ -413,21 +413,21 @@ title: "글쓰기"
         if (nums.length > 0 && nums.every(function (n) { return !!photoMap[n]; })) {
           return '\n' + nums.map(function (n) {
             var p = photoMap[n];
-            return '![사진' + p.label + '](../../assets/images/' + slug + '/' + p.filename + ')';
+            return '![사진' + p.label + '](/assets/images/' + slug + '/' + p.filename + ')';
           }).join('\n\n') + '\n';
         }
       }
       return line;
     }).join('\n');
     photos.forEach(function (p) {
-      var path = '../../assets/images/' + slug + '/' + p.filename;
+      var path = '/assets/images/' + slug + '/' + p.filename;
       var md = '\n\n![사진' + p.label + '](' + path + ')\n\n';
       mdBody = mdBody.split('[사진' + p.label + ']').join(md);
       mdBody = mdBody.split('[' + p.label + ']').join(md);
     });
     // 본문에 안 넣은 사진은 맨 뒤에 붙이기
     photos.forEach(function (p) {
-      var path = '../../assets/images/' + slug + '/' + p.filename;
+      var path = '/assets/images/' + slug + '/' + p.filename;
       var md = '![사진' + p.label + '](' + path + ')';
       if (mdBody.indexOf(path) === -1) mdBody += '\n\n' + md + '\n';
     });
